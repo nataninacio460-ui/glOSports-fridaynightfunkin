@@ -29,9 +29,9 @@ Without step 4, some stages may crash because of low memory.
 |---|---|---|
 | D-pad / sticks | Notes | Navigate |
 | Y (left) | Left note | – |
-| B (bottom) | Down note | Back |
+| B (bottom) | Down note | Confirm |
 | X (top) | Up note | – |
-| A (right) | Right note | Confirm |
+| A (right) | Right note | Back |
 | Start | Pause | Confirm |
 | Select | Reset | – |
 | L1 / R1 | Volume down / up | Volume down / up |
